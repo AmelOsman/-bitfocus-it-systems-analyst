@@ -1,4 +1,3 @@
-# -bitfocus-it-systems-analyst
 Amel Osman – IT Systems Analyst, Bitfocus
 
 Why I'd be a strong fit for the IT Systems Analyst role on the Bitfocus Technical Support team.
